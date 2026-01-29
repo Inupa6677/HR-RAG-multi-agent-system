@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "query": "How many days of annual leave do I get?",
+    "expected_policy": "HR-LEAVE-001",
+    "expected_topic": "leave",
+    "difficulty": "easy",
+    "category": "entitlement"
+  },
+  {
+    "id": 2,
+    "query": "Can I work from home full-time?",
+    "expected_policy": "HR-WFH-003",
+    "expected_topic": "wfh",
+    "difficulty": "easy",
+    "category": "eligibility"
+  },
+  {
+    "id": 3,
+    "query": "What medical expenses are covered in OPD claims?",
+    "expected_policy": "HR-OPD-002",
+    "expected_topic": "opd_claims",
+    "difficulty": "medium",
+    "category": "coverage"
+  },
+  {
+    "id": 4,
+    "query": "What happens if I'm late to work multiple times?",
+    "expected_policy": "HR-ATT-004",
+    "expected_topic": "attendance",
+    "difficulty": "medium",
+    "category": "violations"
+  },
+  {
+    "id": 5,
+    "query": "How long is the probation period?",
+    "expected_policy": "HR-PROB-005",
+    "expected_topic": "probation",
+    "difficulty": "easy",
+    "category": "duration"
+  },
+  {
+    "id": 6,
+    "query": "How do I submit my OPD claim online?",
+    "expected_policy": "HR-OPD-002",
+    "expected_topic": "opd_claims",
+    "difficulty": "medium",
+    "category": "procedure"
+  },
+  {
+    "id": 7,
+    "query": "Do I need manager approval for ad-hoc WFH?",
+    "expected_policy": "HR-WFH-003",
+    "expected_topic": "wfh",
+    "difficulty": "medium",
+    "category": "approval"
+  },
+  {
+    "id": 8,
+    "query": "Can I carry forward unused annual leave?",
+    "expected_policy": "HR-LEAVE-001",
+    "expected_topic": "leave",
+    "difficulty": "hard",
+    "category": "carryforward"
+  },
+  {
+    "id": 9,
+    "query": "What are the performance review criteria during probation?",
+    "expected_policy": "HR-PROB-005",
+    "expected_topic": "probation",
+    "difficulty": "hard",
+    "category": "evaluation"
+  },
+  {
+    "id": 10,
+    "query": "Is biometric attendance mandatory for flexi-hours employees?",
+    "expected_policy": "HR-ATT-004",
+    "expected_topic": "attendance",
+    "difficulty": "hard",
+    "category": "compliance"
+  }
+]

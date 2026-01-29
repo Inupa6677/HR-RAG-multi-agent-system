@@ -1,0 +1,28 @@
+# Backend Requirements - Production Ready
+
+# FastAPI Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# CORS and middleware
+python-multipart==0.0.6
+
+# Environment variables
+python-dotenv==1.0.0
+
+# HTTP client (for testing)
+httpx==0.26.0
+
+# Logging and monitoring
+python-json-logger==2.0.7
+
+# RAG Dependencies (inherited from parent)
+# These should already be installed in parent venv:
+# - langchain
+# - langchain-openai
+# - langgraph
+# - faiss-cpu
+# - openai
+# - tiktoken

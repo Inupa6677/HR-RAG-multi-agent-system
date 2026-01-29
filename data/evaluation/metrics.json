@@ -1,0 +1,177 @@
+{
+  "total_questions": 10,
+  "top_k": 3,
+  "recall_at_3": 1.0,
+  "precision_at_3": 1.0,
+  "mrr": 1.0,
+  "accuracy_at_1": 1.0,
+  "by_difficulty": {
+    "easy": {
+      "total": 3,
+      "recall_at_k": 1.0,
+      "accuracy_at_1": 1.0
+    },
+    "medium": {
+      "total": 4,
+      "recall_at_k": 1.0,
+      "accuracy_at_1": 1.0
+    },
+    "hard": {
+      "total": 3,
+      "recall_at_k": 1.0,
+      "accuracy_at_1": 1.0
+    }
+  },
+  "detailed_results": [
+    {
+      "question_id": 1,
+      "query": "How many days of annual leave do I get?",
+      "expected_policy": "HR-LEAVE-001",
+      "retrieved_policies": [
+        "HR-LEAVE-001",
+        "HR-LEAVE-001",
+        "HR-LEAVE-001"
+      ],
+      "policy_found_in_top_k": true,
+      "rank_1_correct": true,
+      "policy_rank": 1,
+      "top_score": 0.5359021381252169,
+      "difficulty": "easy"
+    },
+    {
+      "question_id": 2,
+      "query": "Can I work from home full-time?",
+      "expected_policy": "HR-WFH-003",
+      "retrieved_policies": [
+        "HR-WFH-003",
+        "HR-WFH-003",
+        "HR-WFH-003"
+      ],
+      "policy_found_in_top_k": true,
+      "rank_1_correct": true,
+      "policy_rank": 1,
+      "top_score": 0.4908444369963621,
+      "difficulty": "easy"
+    },
+    {
+      "question_id": 3,
+      "query": "What medical expenses are covered in OPD claims?",
+      "expected_policy": "HR-OPD-002",
+      "retrieved_policies": [
+        "HR-OPD-002",
+        "HR-OPD-002",
+        "HR-OPD-002"
+      ],
+      "policy_found_in_top_k": true,
+      "rank_1_correct": true,
+      "policy_rank": 1,
+      "top_score": 0.6053802335740991,
+      "difficulty": "medium"
+    },
+    {
+      "question_id": 4,
+      "query": "What happens if I'm late to work multiple times?",
+      "expected_policy": "HR-ATT-004",
+      "retrieved_policies": [
+        "HR-ATT-004",
+        "HR-ATT-004",
+        "HR-ATT-004"
+      ],
+      "policy_found_in_top_k": true,
+      "rank_1_correct": true,
+      "policy_rank": 1,
+      "top_score": 0.5191506795566126,
+      "difficulty": "medium"
+    },
+    {
+      "question_id": 5,
+      "query": "How long is the probation period?",
+      "expected_policy": "HR-PROB-005",
+      "retrieved_policies": [
+        "HR-PROB-005",
+        "HR-PROB-005",
+        "HR-PROB-005"
+      ],
+      "policy_found_in_top_k": true,
+      "rank_1_correct": true,
+      "policy_rank": 1,
+      "top_score": 0.5938849715160477,
+      "difficulty": "easy"
+    },
+    {
+      "question_id": 6,
+      "query": "How do I submit my OPD claim online?",
+      "expected_policy": "HR-OPD-002",
+      "retrieved_policies": [
+        "HR-OPD-002",
+        "HR-OPD-002",
+        "HR-OPD-002"
+      ],
+      "policy_found_in_top_k": true,
+      "rank_1_correct": true,
+      "policy_rank": 1,
+      "top_score": 0.5847472880022987,
+      "difficulty": "medium"
+    },
+    {
+      "question_id": 7,
+      "query": "Do I need manager approval for ad-hoc WFH?",
+      "expected_policy": "HR-WFH-003",
+      "retrieved_policies": [
+        "HR-WFH-003",
+        "HR-WFH-003",
+        "HR-WFH-003"
+      ],
+      "policy_found_in_top_k": true,
+      "rank_1_correct": true,
+      "policy_rank": 1,
+      "top_score": 0.5747496940268938,
+      "difficulty": "medium"
+    },
+    {
+      "question_id": 8,
+      "query": "Can I carry forward unused annual leave?",
+      "expected_policy": "HR-LEAVE-001",
+      "retrieved_policies": [
+        "HR-LEAVE-001",
+        "HR-LEAVE-001",
+        "HR-LEAVE-001"
+      ],
+      "policy_found_in_top_k": true,
+      "rank_1_correct": true,
+      "policy_rank": 1,
+      "top_score": 0.5085817248813517,
+      "difficulty": "hard"
+    },
+    {
+      "question_id": 9,
+      "query": "What are the performance review criteria during probation?",
+      "expected_policy": "HR-PROB-005",
+      "retrieved_policies": [
+        "HR-PROB-005",
+        "HR-PROB-005",
+        "HR-PROB-005"
+      ],
+      "policy_found_in_top_k": true,
+      "rank_1_correct": true,
+      "policy_rank": 1,
+      "top_score": 0.6061056308897829,
+      "difficulty": "hard"
+    },
+    {
+      "question_id": 10,
+      "query": "Is biometric attendance mandatory for flexi-hours employees?",
+      "expected_policy": "HR-ATT-004",
+      "retrieved_policies": [
+        "HR-ATT-004",
+        "HR-ATT-004",
+        "HR-ATT-004"
+      ],
+      "policy_found_in_top_k": true,
+      "rank_1_correct": true,
+      "policy_rank": 1,
+      "top_score": 0.5735556409156479,
+      "difficulty": "hard"
+    }
+  ]
+}
